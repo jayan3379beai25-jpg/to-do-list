@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-container {
+    width: 400px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.todo-container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#todoInput {
+    width: 72%;
+    padding: 10px;
+    border: 2px solid #4facfe;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+}
+
+#addBtn {
+    width: 24%;
+    padding: 10px;
+    margin-left: 5px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#addBtn:hover {
+    background: #2196f3;
+}
+
+#todoList {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#todoList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f4f4f4;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    font-size: 16px;
+    word-break: break-word;
+}
+
+#todoList li button {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#todoList li button:hover {
+    background: #d93636;
+}
+
+@media (max-width: 450px) {
+    .todo-container {
+        width: 90%;
+    }
+
+    #todoInput {
+        width: 68%;
+    }
+
+    #addBtn {
+        width: 28%;
+    }
+}
